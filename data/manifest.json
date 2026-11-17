@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-10",
+ "generated": "2026-11-17",
  "season": 2026,
  "years": [
   2021,
@@ -14,8 +14,8 @@
    "name": "ACC",
    "slug": "acc",
    "file": "seasons_acc.json",
-   "players": 394,
-   "rows": 698
+   "players": 396,
+   "rows": 702
   },
   {
    "name": "American Athletic",
@@ -77,8 +77,8 @@
    "name": "SEC",
    "slug": "sec",
    "file": "seasons_sec.json",
-   "players": 351,
-   "rows": 685
+   "players": 353,
+   "rows": 687
   },
   {
    "name": "Sun Belt",
